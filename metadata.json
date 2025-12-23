@@ -1,0 +1,7 @@
+{
+  "name": "Copy of YouTube Music AI Equalizer",
+  "description": "A high-end audio equalizer for YouTube Music with AI-powered preset suggestions and real-time visualizers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
